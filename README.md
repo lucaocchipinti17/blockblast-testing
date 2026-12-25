@@ -2,7 +2,7 @@
 
 Run the continuous solver on a Mac with a connected iPhone. The Mac reads the board and moves the pieces on the phone. **Start sends real touches to the iPhone.** Keep your authorized test game in front until you stop the solver.
 
-**[Download the ZIP](https://github.com/lucaocchipinti17/blockblast-testing/archive/refs/heads/main.zip)** · Sign in to GitHub with the account that received the invitation. You can also choose **Code → Download ZIP** above.
+**[Download the ZIP](https://github.com/lucaocchipinti17/blockblast-testing/archive/refs/heads/main.zip)** · You can also choose **Code → Download ZIP** above.
 
 ## What you need
 
